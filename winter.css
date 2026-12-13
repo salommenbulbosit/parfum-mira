@@ -1,0 +1,44 @@
+/* =========================================================
+   Qishki (Yangi yil) variant — style.css ustidan ulanadi.
+   Faqat ranglar va bir nechta detal o‘zgaradi.
+   ========================================================= */
+:root{
+  color-scheme:dark;
+  --bg:#0d1826;
+  --surface:#15243a;
+  --photo:#ffffff;
+  --soft:#1c2e47;
+  --text:#eef3f8;
+  --muted:#8b9db3;
+  --line:#22364f;
+  --accent:#eef3f8;
+  --on-accent:#0d1826;
+  --gold:#d9c08a;
+  --tag:#0d1826;
+  --bar:rgba(21,36,58,.82);
+  --bar-top:rgba(13,24,38,.82);
+  --shadow:0 1px 2px rgba(0,0,0,.2),0 14px 36px rgba(0,0,0,.35);
+}
+
+/* yumshoq tungi yorug‘lik */
+body{background:
+  radial-gradient(1200px 600px at 80% -10%,rgba(120,160,210,.16),transparent 60%),
+  radial-gradient(900px 500px at -10% 10%,rgba(217,192,138,.07),transparent 60%),
+  var(--bg);background-attachment:fixed}
+
+/* qor (snow.js) */
+#snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:15}
+
+.logo i{background:var(--soft);color:#fff;border:1px solid var(--line)}
+/* banner: muzli shisha effekti */
+.hc{background:linear-gradient(155deg,rgba(40,66,100,.55),rgba(21,36,58,.75));border-color:rgba(160,190,225,.16);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.hc::before{content:"";position:absolute;inset:-40% -10% auto auto;width:60%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(170,200,240,.18),transparent 65%);pointer-events:none}
+.hc .eb::before{content:"❄ ";}
+.qadd{background:#0d1826}
+.seg button.on{box-shadow:none}
+.search:focus-within{border-color:var(--muted);box-shadow:0 0 0 4px rgba(255,255,255,.05)}
+.brand .b{border-color:transparent}
+.ci .mini{border-color:transparent}
+.sheet-wrap .bd{background:rgba(5,10,18,.6)}
+.tag{background:#0d1826}
+.tag::before{content:"❄ ";}
